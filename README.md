@@ -78,7 +78,7 @@ I run **Claude Code, Codex, Antigravity and Cursor** across a personal multi-mac
 - **Data:** Spark, Airflow, Kafka, Snowflake, Databricks, Postgres, Redis
 - **Cloud:** GCP, AWS, Azure, Terraform, Kubernetes, Docker
 
-*(Does syntax even matter any more? Fundamentals over syntax.)*
+*(Does syntax even matter anymore? Fundamentals and systems design over languages.)*
 
 <!---
 davidtandoh/davidtandoh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
