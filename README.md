@@ -68,8 +68,27 @@ I run **Claude Code, Codex, Antigravity and Cursor** across a personal multi-mac
   <img src="https://img.shields.io/badge/Rust-1e1d19?style=for-the-badge&logo=rust&logoColor=F74C00" height="28" alt="Rust">
   <img src="assets/badges/typescript.svg" height="28" alt="TypeScript">
   <img src="assets/badges/flutter.svg" height="28" alt="Flutter">
-  <img src="https://img.shields.io/badge/Kafka-1e1d19?style=for-the-badge&logo=apachekafka&logoColor=white" height="28" alt="Kafka">
+</p>
+<p>
+  <img src="assets/badges/aws.svg" height="28" alt="AWS">
+  <img src="assets/badges/azure.svg" height="28" alt="Azure">
+  <img src="assets/badges/gcp.svg" height="28" alt="GCP">
+  <img src="assets/badges/terraform.svg" height="28" alt="Terraform">
+</p>
+<p>
+  <img src="assets/badges/docker.svg" height="28" alt="Docker">
   <img src="https://img.shields.io/badge/Kubernetes-1e1d19?style=for-the-badge&logo=kubernetes&logoColor=326CE5" height="28" alt="Kubernetes">
+  <img src="assets/badges/github-actions.svg" height="28" alt="GitHub Actions">
+  <img src="assets/badges/gitlab.svg" height="28" alt="GitLab CI/CD">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Databricks-1e1d19?style=for-the-badge&logo=databricks&logoColor=FF3621" height="28" alt="Databricks">
+  <img src="https://img.shields.io/badge/Spark-1e1d19?style=for-the-badge&logo=apachespark&logoColor=E25A1C" height="28" alt="Spark">
+  <img src="assets/badges/snowflake.svg" height="28" alt="Snowflake">
+  <img src="https://img.shields.io/badge/Kafka-1e1d19?style=for-the-badge&logo=apachekafka&logoColor=white" height="28" alt="Kafka">
+  <img src="assets/badges/airflow.svg" height="28" alt="Airflow">
+  <img src="assets/badges/postgresql.svg" height="28" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MongoDB-1e1d19?style=for-the-badge&logo=mongodb&logoColor=47A248" height="28" alt="MongoDB">
 </p>
 
 - **AI:** multi-agent orchestration, RAG, tool calling, MCP, evals
