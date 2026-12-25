@@ -1,68 +1,82 @@
+<img src="assets/hero.svg" width="100%" alt="David Tandoh. Lead AI Engineer, Agentic Systems, Fintech and Payments.">
 
-<p align="center">
-  <a href="https://davidtandoh.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=800&color=FFFFFF&center=true&vCenter=true&width=760&lines=Senior+Software+Engineer;Building+agentic+systems;Fintech+%C2%B7+Payments+%C2%B7+Deep+Tech;GuideX+%C2%B7+DXJ+%C2%B7+Cygnal+%C2%B7+Bosun" alt="David Tandoh" />
-  </a>
+**Lead AI Engineer.** I build agentic systems and production platforms across AI, fintech and payments.
+
+<p>
+  <a href="https://davidtandoh.com"><img src="https://img.shields.io/badge/davidtandoh.com-1e1d19?style=for-the-badge" height="28" alt="Website: davidtandoh.com"></a>
+  <a href="https://www.linkedin.com/in/davidtandoh"><img src="https://img.shields.io/badge/LinkedIn-1e1d19?style=for-the-badge" height="28" alt="LinkedIn"></a>
+  <a href="https://x.com/tanoe09"><img src="https://img.shields.io/badge/%40tanoe09-1e1d19?style=for-the-badge&logo=x&logoColor=e9b36a" height="28" alt="X: @tanoe09"></a>
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,spring,ts,react,nextjs,flutter,python,fastapi,gcp,aws,terraform,postgres,redis,firebase,docker,kubernetes&perline=8" />
+## Flagship systems
+
+### [Keel](https://github.com/davidtandoh/keel)
+
+A local-first control plane and Studio UI for running AI coding agents across your own machines. One Rust binary shows which agents need help, lets you take over a stuck session, and tests whether a change to your instructions fixed the problem.
+
+```sh
+brew install davidtandoh/tap/keel
+```
+
+<a href="https://github.com/davidtandoh/keel"><img src="assets/keel-demo.gif" width="100%" alt="Terminal demo: installing Keel with Homebrew, checking three machines with keel status, then listing Claude Code, Codex, Antigravity and Cursor workers. The Cursor worker is flagged as needing you."></a>
+
+<sub>Illustrative fleet with sample data.</sub>
+
+### [GuideX](https://lets.guidex.you)
+
+A travel-tech experiences marketplace, "where the world books Africa." Bookings, ticketing and international payments across iOS, Android and web.
+
+### Cygnal
+
+A real-time fraud intelligence platform for African banks and fintechs. ISO 8583 transactions, rules plus machine learning, and an examiner-grade audit trail.
+
+### DXJ Signal Engine
+
+A weekly AI equity-research engine. Deterministic screening picks the names; deep-research agents write the cited dossiers.
+
+## Personal Agent OS
+
+Keel runs the agents. The pieces around it supply their skills, their connections and their memory.
+
+<img src="assets/agent-os.svg" width="100%" alt="Architecture diagram: Keel orchestrates Claude Code, Codex, Antigravity and Cursor, with keel-pack supplying skills and safety hooks, keel-adapters connecting tools, and a memory layer carrying decisions between sessions.">
+
+The open-source parts:
+
+| Repository | What it does |
+| --- | --- |
+| [keel](https://github.com/davidtandoh/keel) | Control plane for local and SSH agents: host admission governor, Studio takeover, paired evals, MCP |
+| [keel-pack](https://github.com/davidtandoh/keel-pack) | Engineering skills, starter rules and safety hooks that work across agent harnesses |
+| [keel-adapters](https://github.com/davidtandoh/keel-adapters) | Adapter recipes for terminals, knowledge stores and telemetry |
+| [homebrew-tap](https://github.com/davidtandoh/homebrew-tap) | Homebrew formulae for Keel |
+| [playbooks](https://github.com/davidtandoh/playbooks) | Checklist-driven playbooks for building things well |
+
+## AI-native engineering
+
+I run **Claude Code, Codex, Antigravity and Cursor** across a personal multi-machine fleet, coordinated with Keel.
+
+- **Isolated:** each concurrent task gets its own git worktree, so agents never share a checkout.
+- **Evaluated:** automated evals test changes to skills, rules and prompts.
+- **Verified:** work ships on evidence from tests, checks and review, not on an agent's word.
+- **Remembered:** a shared knowledge and memory layer carries decisions between sessions.
+
+## Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-1e1d19?style=for-the-badge&logo=python&logoColor=e9b36a" height="28" alt="Python">
+  <img src="https://img.shields.io/badge/Rust-1e1d19?style=for-the-badge&logo=rust&logoColor=e9b36a" height="28" alt="Rust">
+  <img src="https://img.shields.io/badge/Kotlin-1e1d19?style=for-the-badge&logo=kotlin&logoColor=e9b36a" height="28" alt="Kotlin">
+  <img src="https://img.shields.io/badge/TypeScript-1e1d19?style=for-the-badge&logo=typescript&logoColor=e9b36a" height="28" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Flutter-1e1d19?style=for-the-badge&logo=flutter&logoColor=e9b36a" height="28" alt="Flutter">
+  <img src="https://img.shields.io/badge/Kafka-1e1d19?style=for-the-badge&logo=apachekafka&logoColor=e9b36a" height="28" alt="Kafka">
+  <img src="https://img.shields.io/badge/Kubernetes-1e1d19?style=for-the-badge&logo=kubernetes&logoColor=e9b36a" height="28" alt="Kubernetes">
 </p>
 
-<p align="center">
-  <a href="https://davidtandoh.com"><img src="https://img.shields.io/badge/Website-000?style=flat&logo=safari&logoColor=white"></a>
-  <a href="https://linkedin.com/in/davidtandoh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
-  <a href="https://x.com/tanoe09"><img src="https://img.shields.io/badge/X-000?style=flat&logo=x&logoColor=white"></a>
-</p>
+- **AI:** multi-agent orchestration, RAG, tool calling, MCP, evals
+- **Languages:** Python, Kotlin, TypeScript, Rust, Dart
+- **Product:** Spring Boot, FastAPI, React, Next.js, Flutter
+- **Data:** Spark, Airflow, Kafka, Snowflake, Databricks, Postgres, Redis
+- **Cloud:** GCP, AWS, Azure, Terraform, Kubernetes, Docker
 
-  👋 Hey, I'm David                                                                                     
-                                                                                                        
-  I build **agentic systems** and production-grade platforms at the intersection of **AI, fintech & payments** — 
-  from data pipelines and backend services to cross-platform products.                                                                                        
-                                                                                                        
-  Most days you'll find me:                                                                             
-  - Designing scalable data pipelines (Spark, Airflow, Snowflake, Kafka, Databricks)
-  - Designing **agentic / LLM systems** — multi-agent orchestration, RAG, tool-calling and evals
-  - Shipping backend services in Kotlin / Spring Boot
-  - Building cross-platform products with Flutter and Next.js
-  - Wiring up payment flows, multi-currency pricing, and marketplace infrastructure
-  - Coordinating multi-repo systems (backend → cloud functions → mobile → web)
-  - Obsessing over clean abstractions, idempotency, and systems that don't page you at 3am
-
-  Currently building: **[GuideX](https://lets.guidex.you)** — a travel-tech experiences marketplace, end-to-end — Kotlin/Spring Boot APIs (hosted on Cloud Run), Firebase Cloud
-  Functions, Data Connect, Flutter mobile app, and a Next.js web client — with real-time bookings, ticketing, and
-  international payment processing.
-
-  Infra - Terraform, GCP, AWS, Azure
-
-  ### 🚀 Selected projects
-  - **[GuideX](https://lets.guidex.you)** — a travel-tech experiences marketplace, “where the world books Africa.” Live on iOS, Android & web.
-  - **DXJ Signal Engine** — a weekly AI equity-research engine: a deterministic signal flags high-growth US stocks; a “Hermes” deep-research agent writes cited dossiers on the top names.
-  - **Cygnal** — a real-time fraud intelligence platform for African banks & fintechs (ISO 8583, rules + ML, examiner-grade audit trail).
-  - **Bosun** — a private, always-on agent that orchestrates a crew of coding agents across projects, with a tap-to-approve safety gate.
-
-  AI-Native Development
-
-  I write code with Cursor, Claude Code, and OpenAI Codex as core parts of my workflow — not as
-  autocomplete, but as genuine force multipliers:
-
-  - Cursor as my primary IDE — inline AI assistance for rapid iteration across Kotlin, Dart, TypeScript,
-   and React
-  - Claude Code as a pair programmer for complex, multi-repo tasks — I architect the plan, then execute
-  full-stack features spanning 4 codebases in a single session (backend → cloud functions → mobile →
-  web)
-  - OpenAI Codex for autonomous task execution and parallel workstreams
-  - AI-assisted cross-codebase debugging — tracing issues across service boundaries (e.g. tracking why a
-   Firestore document isn't created from Spring Boot through Cloud Functions to the mobile client)
-  - AI-driven merge conflict resolution on complex domain logic files
-  - Comprehensive PR generation with structured descriptions across multiple repositories
-
-  I treat AI tooling the way I treat any good infrastructure: learn its strengths, set clear boundaries,
-   and let it handle the throughput while I focus on the architecture and product decisions.
-
-  I care deeply about robustness, clarity, and shipping things that actually get used.
-
-  🌐 More at **[davidtandoh.com](https://davidtandoh.com)**
 <!---
 davidtandoh/davidtandoh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
