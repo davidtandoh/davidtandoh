@@ -3,9 +3,9 @@
 **Lead AI Engineer.** I build agentic systems and production platforms across AI, fintech and payments.
 
 <p>
-  <a href="https://davidtandoh.com"><img src="https://img.shields.io/badge/davidtandoh.com-1e1d19?style=for-the-badge" height="28" alt="Website: davidtandoh.com"></a>
-  <a href="https://www.linkedin.com/in/davidtandoh"><img src="https://img.shields.io/badge/LinkedIn-1e1d19?style=for-the-badge" height="28" alt="LinkedIn"></a>
-  <a href="https://x.com/tanoe09"><img src="https://img.shields.io/badge/%40tanoe09-1e1d19?style=for-the-badge&logo=x&logoColor=e9b36a" height="28" alt="X: @tanoe09"></a>
+  <a href="https://davidtandoh.com"><img src="assets/badges/website.svg" height="28" alt="Website: davidtandoh.com"></a>
+  <a href="https://www.linkedin.com/in/davidtandoh"><img src="assets/badges/linkedin.svg" height="28" alt="LinkedIn"></a>
+  <a href="https://x.com/tanoe09"><img src="https://img.shields.io/badge/%40tanoe09-1e1d19?style=for-the-badge&logo=x&logoColor=white" height="28" alt="X: @tanoe09"></a>
 </p>
 
 ## Flagship systems
@@ -62,13 +62,13 @@ I run **Claude Code, Codex, Antigravity and Cursor** across a personal multi-mac
 ## Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Python-1e1d19?style=for-the-badge&logo=python&logoColor=e9b36a" height="28" alt="Python">
-  <img src="https://img.shields.io/badge/Rust-1e1d19?style=for-the-badge&logo=rust&logoColor=e9b36a" height="28" alt="Rust">
-  <img src="https://img.shields.io/badge/Kotlin-1e1d19?style=for-the-badge&logo=kotlin&logoColor=e9b36a" height="28" alt="Kotlin">
-  <img src="https://img.shields.io/badge/TypeScript-1e1d19?style=for-the-badge&logo=typescript&logoColor=e9b36a" height="28" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Flutter-1e1d19?style=for-the-badge&logo=flutter&logoColor=e9b36a" height="28" alt="Flutter">
-  <img src="https://img.shields.io/badge/Kafka-1e1d19?style=for-the-badge&logo=apachekafka&logoColor=e9b36a" height="28" alt="Kafka">
-  <img src="https://img.shields.io/badge/Kubernetes-1e1d19?style=for-the-badge&logo=kubernetes&logoColor=e9b36a" height="28" alt="Kubernetes">
+  <img src="assets/badges/python.svg" height="28" alt="Python">
+  <img src="https://img.shields.io/badge/Rust-1e1d19?style=for-the-badge&logo=rust&logoColor=F74C00" height="28" alt="Rust">
+  <img src="assets/badges/kotlin.svg" height="28" alt="Kotlin">
+  <img src="assets/badges/typescript.svg" height="28" alt="TypeScript">
+  <img src="assets/badges/flutter.svg" height="28" alt="Flutter">
+  <img src="https://img.shields.io/badge/Kafka-1e1d19?style=for-the-badge&logo=apachekafka&logoColor=white" height="28" alt="Kafka">
+  <img src="https://img.shields.io/badge/Kubernetes-1e1d19?style=for-the-badge&logo=kubernetes&logoColor=326CE5" height="28" alt="Kubernetes">
 </p>
 
 - **AI:** multi-agent orchestration, RAG, tool calling, MCP, evals
