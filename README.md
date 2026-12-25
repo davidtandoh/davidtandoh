@@ -62,9 +62,10 @@ I run **Claude Code, Codex, Antigravity and Cursor** across a personal multi-mac
 ## Stack
 
 <p>
+  <img src="assets/badges/java.svg" height="28" alt="Java">
+  <img src="assets/badges/kotlin.svg" height="28" alt="Kotlin">
   <img src="assets/badges/python.svg" height="28" alt="Python">
   <img src="https://img.shields.io/badge/Rust-1e1d19?style=for-the-badge&logo=rust&logoColor=F74C00" height="28" alt="Rust">
-  <img src="assets/badges/kotlin.svg" height="28" alt="Kotlin">
   <img src="assets/badges/typescript.svg" height="28" alt="TypeScript">
   <img src="assets/badges/flutter.svg" height="28" alt="Flutter">
   <img src="https://img.shields.io/badge/Kafka-1e1d19?style=for-the-badge&logo=apachekafka&logoColor=white" height="28" alt="Kafka">
@@ -72,10 +73,12 @@ I run **Claude Code, Codex, Antigravity and Cursor** across a personal multi-mac
 </p>
 
 - **AI:** multi-agent orchestration, RAG, tool calling, MCP, evals
-- **Languages:** Python, Kotlin, TypeScript, Rust, Dart
+- **Languages:** Java, Kotlin, Python, TypeScript, Rust, Dart
 - **Product:** Spring Boot, FastAPI, React, Next.js, Flutter
 - **Data:** Spark, Airflow, Kafka, Snowflake, Databricks, Postgres, Redis
 - **Cloud:** GCP, AWS, Azure, Terraform, Kubernetes, Docker
+
+*(Does syntax even matter any more? Fundamentals over syntax.)*
 
 <!---
 davidtandoh/davidtandoh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
