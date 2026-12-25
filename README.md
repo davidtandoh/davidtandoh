@@ -24,7 +24,7 @@ brew install davidtandoh/tap/keel
 
 ### [GuideX](https://lets.guidex.you)
 
-A travel-tech experiences marketplace, "where the world books Africa." Bookings, ticketing and international payments across iOS, Android and web.
+A travel-tech experiences marketplace, "where the world books African destinations." Bookings, ticketing and international payments across iOS, Android and web.
 
 ### Cygnal
 
